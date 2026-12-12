@@ -2,6 +2,14 @@
 
 lmssl is the OpenSSL 4.0.3 command line as one static executable, plus a way to script libcrypto/libssl with compiled lmscript `_lmcode_` bytecode (C/C++, CMake).
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmssl
+depends_on: lmctl-ai/lmcode-cpp   # sdk.lock pin
+dependents: lmctlhq/interpreters   # pinned netcrypt runtime built from lmssl
+```
+
 ## Start here
 
 Read `durable-memory/index.md` first (design notes, read in numeric order). Then `README.md`.
